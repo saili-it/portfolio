@@ -1,0 +1,324 @@
+[
+  {
+    "id": "smab-tech-erp",
+    "title": "SMAB Tech - ERP Module",
+    "category": "Enterprise Management",
+    "description": "Comprehensive ERP (Enterprise Resource Planning) module for managing all aspects of company operations including inventory, accounting, financial reporting, and business processes.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React", "Socket.io", "Redis"],
+    "features": [
+      "Inventory management",
+      "Financial reporting",
+      "Accounting integration",
+      "Real-time data synchronization",
+      "Advanced analytics and reporting"
+    ],
+    "images": [],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-employer",
+    "title": "SMAB Tech - Employee Management Module",
+    "category": "Human Resources",
+    "description": "Complete employee management system for handling employee data, attendance, payroll, performance tracking, and HR operations.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React"],
+    "features": [
+      "Employee database management",
+      "Attendance tracking",
+      "Payroll processing",
+      "Performance evaluation",
+      "HR document management"
+    ],
+    "images": ["platform-smab-co-manage-user.png"],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-website",
+    "title": "SMAB Tech - Website Management Module",
+    "category": "Content Management",
+    "description": "Comprehensive multi-site management module that handles and manages content for multiple websites - one for each brand/mark. Companies can manage all their brand websites' content, pages from a single unified platform.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React"],
+    "features": [
+      "Multi-site management (one website per brand/mark)",
+      "Centralized content management for all brand websites",
+      "Drag-and-drop page builder",
+      "Content management system",
+      "SEO optimization tools",
+      "Multi-language support",
+      "Template customization per brand",
+      "Brand-specific content isolation"
+    ],
+    "images": ["platform-smab-co-website-manage-content.png"],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-blog",
+    "title": "SMAB Tech - Blog Builder Module",
+    "category": "Content Management",
+    "description": "Advanced blog builder with rich text editing, media management, and publishing capabilities for creating and managing company blogs.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React", "Redis"],
+    "features": [
+      "Rich text editor",
+      "Media library management",
+      "Category and tag system",
+      "Scheduled publishing",
+      "SEO optimization",
+      "Comment management"
+    ],
+    "images": [],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-documents",
+    "title": "SMAB Tech - Document Generator Module",
+    "category": "Document Management",
+    "description": "Comprehensive document generation system for creating professional business documents including invoices (factures), delivery notes (BL), quotes (devis), and technical files with customizable templates.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React", "Socket.io", "Redis"],
+    "features": [
+      "Invoice generation (Factures)",
+      "Delivery note creation (BL)",
+      "Quote generation (Devis)",
+      "Technical file generation",
+      "Customizable templates",
+      "PDF export",
+      "Document history and tracking"
+    ],
+    "images": ["paltform-smab-co-facture-bl-devais-documents.png", "platform-smab-co-technical-document-referenced-product.png"],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-recruitment",
+    "title": "SMAB Tech - Recruitment & Job Posting Module",
+    "category": "Human Resources",
+    "description": "Complete recruitment solution for creating job postings, managing candidates, tracking applications, and streamlining the hiring process.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React",  "Redis"],
+    "features": [
+      "Job posting creation and management",
+      "Candidate application tracking",
+      "Resume management",
+      "Interview scheduling",
+      "Candidate evaluation system",
+      "Application status workflow"
+    ],
+    "images": ["platform-smab-co-rh-candidat.png"],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-contacts",
+    "title": "SMAB Tech - Contact Management Module",
+    "category": "CRM",
+    "description": "Advanced contact management system for organizing, tracking, and managing all company contacts, clients, and business relationships.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React", "Redis"],
+    "features": [
+      "Contact database",
+      "Client relationship tracking",
+      "Communication history",
+      "Contact segmentation",
+      "Import/export functionality",
+      "Search and filtering"
+    ],
+    "images": ["platform-smab-co-contacts-list.png"],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-notifications",
+    "title": "SMAB Tech - Template Notifications Module",
+    "category": "Communication",
+    "description": "Flexible notification system with customizable templates for sending automated notifications via multiple channels including email, SMS, and WhatsApp.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React", "Socket.io", "Redis"],
+    "features": [
+      "Customizable notification templates",
+      "Multi-channel delivery (Email, SMS, WhatsApp)",
+      "Scheduled notifications",
+      "Notification history",
+      "Template variables and personalization",
+      "Notification analytics"
+    ],
+    "images": [],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-tech-ticketing",
+    "title": "SMAB Tech - Advanced Ticketing System",
+    "category": "Customer Support",
+    "description": "Real-time ticketing system with Kanban board, drag-and-drop functionality, WhatsApp notifications, and automatic ticket movement based on predefined workflows.",
+    "technologies": ["Node.js", "Express", "MongoDB", "React", "Socket.io", "Redis"],
+    "features": [
+      "Real-time ticket updates",
+      "Kanban board interface",
+      "Drag-and-drop ticket management",
+      "WhatsApp notifications",
+      "Automatic workflow-based ticket movement",
+      "Ticket assignment and routing",
+      "Priority and status management",
+      "Ticket history and audit trail"
+    ],
+    "images": ["platform-smab-co-ticketing-1.png", "platform-smab-co-ticketing-2.png", "platform-smab-co-ticketing-3.png"],
+    "links": {
+      "live": "https://platform.smab-co.com/",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "mabanoil",
+    "title": "Mabanoil.ma - E-commerce Platform",
+    "category": "E-commerce",
+    "description": "Full-featured e-commerce website for a car oil franchise, providing online shopping experience with product catalog, shopping cart, and order management.",
+    "technologies": ["Laravel", "MySQL", "PHP"],
+    "features": [
+      "Product catalog and search",
+      "Shopping cart functionality",
+      "Secure payment processing",
+      "Order management",
+      "User authentication",
+      "Admin dashboard",
+      "Inventory management"
+    ],
+    "images": ["mabanoil.png"],
+    "links": {
+      "live": "https://mabanoil.ma",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "smab-website",
+    "title": "SMAB Product Website",
+    "category": "E-commerce",
+    "description": "E-commerce website for selling SMAB products, integrated with SMAB Tech API for product display and Laravel backend for user authentication and account management.",
+    "technologies": ["React", "Laravel", "MySQL", "REST API"],
+    "features": [
+      "Product catalog from SMAB Tech API",
+      "User authentication and registration",
+      "User account management",
+      "Shopping cart",
+      "Order processing",
+      "Product search and filtering"
+    ],
+    "images": ["site-web-smab-co.png"],
+    "links": {
+      "live": "https://smab-co.com",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "fundays-voucher",
+    "title": "Company Fundays - Voucher Generator",
+    "category": "Document Generation",
+    "description": "Solution for company fundays that generates PDF voucher files for events, rewards, and employee benefits with customizable templates.",
+    "technologies": ["React", "PDF Generation"],
+    "features": [
+      "PDF voucher generation",
+      "Customizable voucher templates",
+      "Bulk voucher creation",
+      "Voucher validation",
+      "Print-ready PDF export"
+    ],
+    "images": ["fundays-one-vercel-app-vouchers.png"],
+    "links": {
+      "live": "",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "email-automation-bot",
+    "title": "Email Automation Bot with n8n",
+    "category": "Automation",
+    "description": "Intelligent email automation bot built with n8n that listens to specific email addresses and automatically replies based on data retrieved from Google Sheets, enabling efficient customer communication.",
+    "technologies": ["n8n", "Google Sheets API", "Email API"],
+    "features": [
+      "Email monitoring and listening",
+      "Automatic email replies",
+      "Google Sheets integration",
+      "Data-driven responses",
+      "Workflow automation",
+      "Email filtering and routing"
+    ],
+    "images": ["bot-reply-email.png"],
+    "links": {
+      "live": "",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "whatsapp-bot",
+    "title": "WhatsApp Client Qualification Bot",
+    "category": "Automation",
+    "description": "Intelligent WhatsApp bot that communicates with clients, conducts qualification tests to determine interest level, and automatically sends personalized offers based on client responses.",
+    "technologies": ["WhatsApp API", "Node.js", "Express"],
+    "features": [
+      "WhatsApp API integration",
+      "Automated conversations",
+      "Client qualification tests",
+      "Interest level assessment",
+      "Automated offer delivery",
+      "Conversation flow management",
+      "Response tracking"
+    ],
+    "images": ["bot-calification-client-intersred-whatsap.png"],
+    "links": {
+      "live": "",
+      "github": ""
+    },
+    "year": "2024"
+  },
+  {
+    "id": "africatoner",
+    "title": "Africa Toner - E-commerce Platform",
+    "category": "E-commerce",
+    "description": "E-commerce website specialized in selling compatible printer toners in Morocco. Features a comprehensive product catalog for brands like HP, Samsung, Lexmark, and Canon, with secure authentication via Google OAuth.",
+    "technologies": ["Laravel", "MySQL", "Google OAuth", "PHP"],
+    "features": [
+      "Product catalog with multiple brands (HP, Samsung, Lexmark, Canon)",
+      "Shopping cart and checkout",
+      "Google OAuth authentication",
+      "User account management",
+      "Product search and filtering",
+      "Flash sales and promotions",
+      "Order management",
+      "Payment processing",
+      "Admin dashboard"
+    ],
+    "images": ["africatoner.png"],
+    "links": {
+      "live": "https://africatoner.com",
+      "github": ""
+    },
+    "year": "2024"
+  }
+]
