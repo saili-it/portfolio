@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 import { useEffect, useState } from "react";
 import { FiGithub, FiLinkedin, FiMail, FiExternalLink, FiArrowRight, FiX, FiMoon, FiSun, FiMessageCircle, FiSend } from 'react-icons/fi';
 import { SiReact, SiNodedotjs, SiMongodb, SiPostgresql, SiRedis, SiDocker, SiKubernetes, SiTailwindcss, SiJavascript, SiTypescript } from 'react-icons/si';
@@ -51,7 +52,7 @@ export default function App() {
     General: [
       { q: "What makes Hamid stand out?", a: "Hamid is a full-stack developer with 5+ years of development journey since 2019 and 3+ years of professional experience. He specializes in building scalable web applications with expertise in modern technologies and enterprise-level systems." },
       { q: "What is Hamid passionate about?", a: "Hamid is passionate about turning ideas into reality through code and continuously learning new technologies to stay ahead in the dynamic tech field. He loves working on complex systems and real-time data synchronization." },
-      { q: "How can I contact Hamid?", a: "You can reach out via email at your@email.com, connect on GitHub and LinkedIn using the links in the Contact section, or use the contact form at the bottom of the page." }
+      { q: "How can I contact Hamid?", a: "You can reach out via email at hamidovicsaili@gmail.com, connect on GitHub at https://github.com/saili-it and LinkedIn at https://www.linkedin.com/in/hamid-saili-90454a204/, or use the contact form at the bottom of the page." }
     ],
     Technical: [
       { q: "What technologies does Hamid use?", a: "Hamid works with Node.js, Express, MongoDB, React, Laravel, PHP, Tailwind CSS, Redis, Socket.io, Docker, and many more. He's skilled in both frontend and backend technologies." },
@@ -463,7 +464,7 @@ export default function App() {
       width: "60px",
       height: "60px",
       borderRadius: "50%",
-      background: "linear-gradient(to right, #3b82f6, #a855f7)",
+      background: "linear-gradient(135deg, #3b82f6, #8b5cf6)",
       border: "none",
       color: "white",
       cursor: "pointer",
@@ -471,56 +472,77 @@ export default function App() {
       alignItems: "center",
       justifyContent: "center",
       fontSize: "1.5rem",
-      boxShadow: "0 4px 20px rgba(139, 92, 246, 0.4)",
-      transition: "all 0.3s",
-      zIndex: 100
+      boxShadow: "0 8px 24px rgba(139, 92, 246, 0.5)",
+      transition: "all 0.3s ease",
+      zIndex: 100,
+      "@media (max-width: 640px)": {
+        width: "50px",
+        height: "50px",
+        bottom: "1.5rem",
+        right: "1.5rem"
+      }
     },
     chatContainer: {
       position: "fixed",
-      bottom: "100px",
+      bottom: "80px",
       right: "2rem",
-      width: "400px",
-      maxHeight: "600px",
+      width: "360px",
+      height: "500px",
       background: isDarkMode 
         ? "linear-gradient(135deg, #1a1f3a 0%, #2d1b4e 100%)"
-        : "linear-gradient(135deg, #ffffff 0%, #f3f4ff 100%)",
+        : "linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%)",
       border: isDarkMode
-        ? "1px solid rgba(255, 255, 255, 0.1)"
-        : "1px solid rgba(0, 0, 0, 0.1)",
-      borderRadius: "1rem",
-      boxShadow: "0 10px 40px rgba(139, 92, 246, 0.3)",
+        ? "1px solid rgba(139, 92, 246, 0.3)"
+        : "1px solid rgba(59, 130, 246, 0.2)",
+      borderRadius: "1.25rem",
+      boxShadow: "0 20px 60px rgba(139, 92, 246, 0.4)",
       display: "flex",
       flexDirection: "column",
       zIndex: 100,
-      "@media (max-width: 640px)": {
-        width: "90vw",
-        maxHeight: "70vh"
+      overflow: "hidden",
+      "@media (max-width: 768px)": {
+        width: "calc(100vw - 2rem)",
+        height: "450px",
+        right: "1rem",
+        bottom: "70px"
+      },
+      "@media (max-width: 480px)": {
+        width: "calc(100vw - 1.5rem)",
+        height: "calc(100vh - 150px)",
+        right: "0.75rem",
+        bottom: "65px",
+        borderRadius: "1rem"
       }
     },
     chatHeader: {
-      padding: "1rem",
+      padding: "1.25rem",
       borderBottom: isDarkMode
-        ? "1px solid rgba(255, 255, 255, 0.1)"
-        : "1px solid rgba(0, 0, 0, 0.1)",
+        ? "1px solid rgba(139, 92, 246, 0.2)"
+        : "1px solid rgba(59, 130, 246, 0.1)",
       display: "flex",
       justifyContent: "space-between",
-      alignItems: "center"
+      alignItems: "center",
+      background: isDarkMode
+        ? "linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(59, 130, 246, 0.05) 100%)"
+        : "linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%)"
     },
     chatTitle: {
-      fontSize: "1rem",
-      fontWeight: "600",
-      background: "linear-gradient(to right, #60a5fa, #a78bfa, #f472b6)",
+      fontSize: "1.125rem",
+      fontWeight: "700",
+      background: "linear-gradient(to right, #3b82f6, #8b5cf6)",
       backgroundClip: "text",
       WebkitBackgroundClip: "text",
-      WebkitTextFillColor: "transparent"
+      WebkitTextFillColor: "transparent",
+      margin: "0"
     },
     chatBody: {
       flex: 1,
       overflowY: "auto",
-      padding: "1rem",
+      padding: "1.25rem",
       display: "flex",
       flexDirection: "column",
-      gap: "0.75rem"
+      gap: "1rem",
+      scrollBehavior: "smooth"
     },
     chatMessage: {
       display: "flex",
@@ -537,97 +559,115 @@ export default function App() {
       maxWidth: "80%"
     },
     messageBubble: {
-      padding: "0.75rem 1rem",
-      borderRadius: "0.75rem",
-      fontSize: "0.875rem",
-      lineHeight: "1.4"
+      padding: "0.875rem 1.125rem",
+      borderRadius: "1rem",
+      fontSize: "0.9375rem",
+      lineHeight: "1.5",
+      wordWrap: "break-word"
     },
     botBubble: {
       background: isDarkMode 
-        ? "rgba(255, 255, 255, 0.1)"
-        : "rgba(59, 130, 246, 0.1)",
-      color: isDarkMode ? "#d1d5db" : "#1a1a1a",
-      border: isDarkMode
-        ? "1px solid rgba(255, 255, 255, 0.1)"
-        : "1px solid rgba(59, 130, 246, 0.2)"
+        ? "rgba(59, 130, 246, 0.15)"
+        : "rgba(59, 130, 246, 0.12)",
+      color: isDarkMode ? "#e5e7eb" : "#1f2937",
+      border: "none",
+      boxShadow: isDarkMode
+        ? "0 2px 8px rgba(0, 0, 0, 0.3)"
+        : "0 2px 4px rgba(0, 0, 0, 0.08)"
     },
     userBubble: {
-      background: "linear-gradient(to right, #3b82f6, #a855f7)",
-      color: "white"
+      background: "linear-gradient(135deg, #3b82f6, #8b5cf6)",
+      color: "white",
+      boxShadow: "0 4px 12px rgba(139, 92, 246, 0.3)"
     },
     categoryTabs: {
       display: "flex",
       gap: "0.5rem",
-      padding: "0.75rem",
+      padding: "0.875rem",
       borderBottom: isDarkMode
-        ? "1px solid rgba(255, 255, 255, 0.1)"
-        : "1px solid rgba(0, 0, 0, 0.1)",
-      overflowX: "auto"
+        ? "1px solid rgba(139, 92, 246, 0.2)"
+        : "1px solid rgba(59, 130, 246, 0.1)",
+      overflowX: "auto",
+      flexWrap: "wrap",
+      justifyContent: "center"
     },
     categoryTab: {
-      padding: "0.5rem 1rem",
-      borderRadius: "0.25rem",
+      padding: "0.625rem 1rem",
+      borderRadius: "0.5rem",
       border: "none",
       cursor: "pointer",
-      fontSize: "0.75rem",
-      fontWeight: "600",
-      transition: "all 0.3s",
+      fontSize: "0.8125rem",
+      fontWeight: "700",
+      transition: "all 0.3s ease",
       whiteSpace: "nowrap"
     },
     quickQuestions: {
       display: "flex",
       flexDirection: "column",
-      gap: "0.5rem",
-      padding: "0.5rem"
+      gap: "0.625rem",
+      padding: "0.875rem",
+      borderBottom: isDarkMode
+        ? "1px solid rgba(139, 92, 246, 0.2)"
+        : "1px solid rgba(59, 130, 246, 0.1)",
+      maxHeight: "120px",
+      overflowY: "auto"
     },
     questionButton: {
-      padding: "0.5rem 0.75rem",
+      padding: "0.625rem 0.875rem",
       background: isDarkMode
         ? "rgba(59, 130, 246, 0.2)"
-        : "rgba(59, 130, 246, 0.1)",
+        : "rgba(59, 130, 246, 0.08)",
       border: isDarkMode
-        ? "1px solid rgba(59, 130, 246, 0.4)"
-        : "1px solid rgba(59, 130, 246, 0.3)",
-      color: "#60a5fa",
-      borderRadius: "0.5rem",
+        ? "1px solid rgba(59, 130, 246, 0.3)"
+        : "1px solid rgba(59, 130, 246, 0.2)",
+      color: isDarkMode ? "#60a5fa" : "#2563eb",
+      borderRadius: "0.625rem",
       cursor: "pointer",
-      fontSize: "0.75rem",
-      transition: "all 0.3s",
+      fontSize: "0.8125rem",
+      fontWeight: "500",
+      transition: "all 0.3s ease",
       textAlign: "left"
     },
     chatInputArea: {
       padding: "1rem",
       borderTop: isDarkMode
-        ? "1px solid rgba(255, 255, 255, 0.1)"
-        : "1px solid rgba(0, 0, 0, 0.1)",
+        ? "1px solid rgba(139, 92, 246, 0.2)"
+        : "1px solid rgba(59, 130, 246, 0.1)",
       display: "flex",
-      gap: "0.5rem"
+      gap: "0.75rem",
+      background: isDarkMode
+        ? "rgba(0, 0, 0, 0.2)"
+        : "rgba(59, 130, 246, 0.02)"
     },
     chatInput: {
       flex: 1,
-      padding: "0.5rem 0.75rem",
+      padding: "0.75rem 1rem",
       background: isDarkMode
-        ? "rgba(255, 255, 255, 0.05)"
-        : "rgba(0, 0, 0, 0.05)",
+        ? "rgba(255, 255, 255, 0.08)"
+        : "rgba(255, 255, 255, 0.8)",
       border: isDarkMode
-        ? "1px solid rgba(255, 255, 255, 0.1)"
-        : "1px solid rgba(0, 0, 0, 0.1)",
-      borderRadius: "0.5rem",
+        ? "1px solid rgba(139, 92, 246, 0.3)"
+        : "1px solid rgba(59, 130, 246, 0.3)",
+      borderRadius: "0.625rem",
       color: isDarkMode ? "white" : "#1a1a1a",
-      fontSize: "0.875rem",
-      outline: "none"
+      fontSize: "0.9375rem",
+      outline: "none",
+      transition: "all 0.3s ease",
+      "::placeholder": {
+        color: isDarkMode ? "rgba(255, 255, 255, 0.5)" : "rgba(0, 0, 0, 0.4)"
+      }
     },
     sendButton: {
-      padding: "0.5rem 1rem",
-      background: "linear-gradient(to right, #3b82f6, #a855f7)",
+      padding: "0.75rem 1.25rem",
+      background: "linear-gradient(135deg, #3b82f6, #8b5cf6)",
       border: "none",
-      borderRadius: "0.5rem",
+      borderRadius: "0.625rem",
       color: "white",
       cursor: "pointer",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      transition: "all 0.3s",
+      transition: "all 0.3s ease",
       fontWeight: "600"
     }
   };
@@ -702,7 +742,7 @@ export default function App() {
               I'm a passionate full-stack developer with expertise in building scalable web applications. With 3+ years of professional experience and 5+ years of development journey since 2019, I've worked on enterprise-level projects involving complex systems and real-time data synchronization.
             </p>
             <p style={{ color: isDarkMode ? "#d1d5db" : "#1a1a1a", lineHeight: "1.6" }}>
-              I love turning ideas into reality through code, and I'm constantly learning new technologies to stay ahead in this dynamic field.
+              {`I love turning ideas into reality through code, and I'm constantly learning new technologies to stay ahead in this dynamic field.`}
             </p>
           </div>
           <div>
@@ -787,13 +827,13 @@ export default function App() {
             I'm always interested in hearing about new projects and opportunities.
           </p>
           <div style={styles.buttonGroup}>
-            <a href="mailto:your@email.com" style={{ ...styles.button, ...styles.buttonPrimary }}>
+            <a href="mailto:hamidovicsaili@gmail.com" style={{ ...styles.button, ...styles.buttonPrimary }}>
               <FiMail /> Send Email
             </a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" style={{ ...styles.button, ...styles.buttonSecondary }}>
+            <a href="https://github.com/saili-it" target="_blank" rel="noopener noreferrer" style={{ ...styles.button, ...styles.buttonSecondary }}>
               <FiGithub /> GitHub
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" style={{ ...styles.button, ...styles.buttonSecondary }}>
+            <a href="https://www.linkedin.com/in/hamid-saili-90454a204/" target="_blank" rel="noopener noreferrer" style={{ ...styles.button, ...styles.buttonSecondary }}>
               <FiLinkedin /> LinkedIn
             </a>
           </div>
@@ -951,24 +991,7 @@ export default function App() {
             ))}
           </div>
 
-          <div style={styles.chatInputArea}>
-            <input
-              type="text"
-              placeholder="Ask something..."
-              value={userInput}
-              onChange={(e) => setUserInput(e.target.value)}
-              onKeyPress={(e) => e.key === "Enter" && handleChatMessage(userInput)}
-              style={styles.chatInput}
-            />
-            <button
-              onClick={() => handleChatMessage(userInput)}
-              style={styles.sendButton}
-              onMouseEnter={(e) => e.currentTarget.style.transform = "scale(1.05)"}
-              onMouseLeave={(e) => e.currentTarget.style.transform = "scale(1)"}
-            >
-              <FiSend size={18} />
-            </button>
-          </div>
+
         </div>
       )}
     </div>
