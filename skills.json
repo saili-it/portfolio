@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Node.js",
+    "icon": "nodejs"
+  },
+  {
+    "name": "Express",
+    "icon": "express"
+  },
+  {
+    "name": "MongoDB",
+    "icon": "mongodb"
+  },
+  {
+    "name": "Laravel",
+    "icon": "laravel"
+  },
+  {
+    "name": "PHP",
+    "icon": "php"
+  },
+  {
+    "name": "React",
+    "icon": "react"
+  },
+  {
+    "name": "Tailwind CSS",
+    "icon": "tailwind"
+  },
+  {
+    "name": "Redis",
+    "icon": "redis"
+  },
+  {
+    "name": "Socket.io",
+    "icon": "socketio"
+  },
+  {
+    "name": "n8n",
+    "icon": "n8n"
+  }
+]
